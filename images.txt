@@ -225,5 +225,6 @@
 #postgres:15
 
 #vllm/vllm-openai:deepseekv41-flash-0909
-vllm/vllm-openai:nightly
-vllm/vllm-openai:v0.31.0
+#vllm/vllm-openai:nightly
+#vllm/vllm-openai:v0.31.0
+vllm/vllm-openai:latest
