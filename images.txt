@@ -228,5 +228,5 @@
 #vllm/vllm-openai:nightly
 #vllm/vllm-openai:v0.31.0
 
-langgenius/dify-api:1.21.0
-#vllm/vllm-openai:latest
+#langgenius/dify-api:1.21.0
+vllm/vllm-openai:latest
